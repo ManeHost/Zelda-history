@@ -1,0 +1,24 @@
+/* Стили сайта об истории The Legend of Zelda */
+body{margin:0;background:#0f2a1d;color:#f3e7c3;font:1.15rem/1.65 Alegreya,Georgia,serif}
+
+main,header,footer{max-width:42rem;margin:auto;padding:1.5rem}
+
+header{text-align:center;padding-top:3rem}
+
+h1,h2{font-family:'Press Start 2P',monospace;color:#f2c14e;line-height:1.6}
+
+h1{font-size:clamp(1.1rem,5vw,1.8rem);text-shadow:4px 4px 0 #000}
+
+h2{font-size:.95rem;margin-top:2.5rem}
+
+.quest{list-style:none;padding:0 0 0 1.5rem;border-left:4px dotted #f2c14e}
+
+.quest li{position:relative;margin:0 0 1.2rem;background:#f3e7c3;color:#23180b;padding:.6rem 1rem;border:4px solid #8a5a22;box-shadow:4px 4px 0 #000}
+
+.quest li::before{content:"";position:absolute;left:-2.35rem;top:1rem;width:.8rem;height:.8rem;background:#f2c14e;transform:rotate(45deg)}
+
+.quest b{display:block;color:#1f5c37}
+
+footer{font-size:.95rem;text-align:center;opacity:.8}
+
+@media (max-width:30rem){body{font-size:1.05rem}header,main,footer{padding:1rem}}
